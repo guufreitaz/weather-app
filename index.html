@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="weather-card">
+      <h1>Weather App</h1>
+      <p class="subtitle">Search for any city and check the current weather</p>
+
+      <form id="searchForm" class="search-box">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter a city name"
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <div id="message" class="message"></div>
+
+      <section id="weatherResult" class="weather-result hidden">
+        <div class="top-info">
+          <div>
+            <h2 id="cityName">City</h2>
+            <p id="weatherDesc">Condition</p>
+          </div>
+          <div class="temperature">
+            <span id="temperature">--</span>
+          </div>
+        </div>
+
+        <div class="details">
+          <div class="detail-box">
+            <span class="label">Wind</span>
+            <span id="wind">--</span>
+          </div>
+          <div class="detail-box">
+            <span class="label">Humidity</span>
+            <span id="humidity">--</span>
+          </div>
+          <div class="detail-box">
+            <span class="label">Feels Like</span>
+            <span id="feelsLike">--</span>
+          </div>
+        </div>
+
+        <div class="forecast-section">
+          <h3>5-Day Forecast</h3>
+          <div id="forecast" class="forecast"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
